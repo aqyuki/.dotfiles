@@ -1,5 +1,6 @@
 tap "floci-io/floci"
 tap "k1low/tap", "https://github.com/k1LoW/homebrew-tap"
+tap "stablyai/orca"
 tap "steipete/tap", trusted: true
 # Securely store and access AWS credentials in development environments
 brew "aws-vault"
@@ -77,12 +78,16 @@ cask "claude-code"
 cask "codex"
 # Menu bar usage monitor for Codex and Claude
 cask "steipete/tap/codexbar", trusted: true
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# IDE for orchestrating AI coding agents across terminals and worktrees
+cask "stablyai/orca/orca", trusted: true
 # Collaboration platform for API development
 cask "postman"
 # Plugin for AWS CLI to start and end sessions that connect to managed instances
