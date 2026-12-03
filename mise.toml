@@ -9,9 +9,13 @@
 [tasks.bootstrap]
 hide = true
 run = [
+  "./scripts/install-mise.sh",
   "./scripts/install-brew.sh",
   "./scripts/install-safe-chain.sh",
   "./scripts/install-atlas.sh",
+  "./scripts/install-antigravity.sh",
+  "./scripts/install-claude.sh",
+  "./scripts/install-codex.sh",
 ]
 
 [settings]

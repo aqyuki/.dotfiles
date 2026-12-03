@@ -40,8 +40,6 @@ brew "kubernetes-cli"
 brew "lazygit"
 # Clone of ls with colorful output, file type icons, and more
 brew "lsd"
-# Polyglot runtime manager (asdf rust clone)
-brew "mise"
 # Simple tool to make locally trusted development certificates
 brew "mkcert"
 # Ambitious Vim-fork focused on extensibility and agility
@@ -68,14 +66,6 @@ brew "k1low/tap/octocov", trusted: true
 cask "1password-cli"
 # Tools for building Android applications
 cask "android-studio"
-# OpenAI's official ChatGPT desktop app
-cask "chatgpt"
-# Anthropic's official Claude AI desktop app
-cask "claude"
-# Terminal-based AI coding assistant
-cask "claude-code"
-# OpenAI's coding agent that runs in your terminal
-cask "codex"
 # Menu bar usage monitor for Codex and Claude
 cask "steipete/tap/codexbar", trusted: true
 # Monospaced coding face with a tall lowercase and programming ligatures
@@ -86,15 +76,11 @@ cask "font-symbols-only-nerd-font"
 cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# IDE for orchestrating AI coding agents across terminals and worktrees
-cask "stablyai/orca/orca", trusted: true
 # Collaboration platform for API development
 cask "postman"
 # Plugin for AWS CLI to start and end sessions that connect to managed instances
 cask "session-manager-plugin"
 # Native GUI tool for relational databases
 cask "tableplus"
-# Open-source code editor
-cask "visual-studio-code"
 # Install and switch between multiple versions of Xcode
 cask "xcodes-app"
