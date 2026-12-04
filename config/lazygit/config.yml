@@ -8,26 +8,32 @@ gui:
   tabWidth: 2
   theme:
     activeBorderColor:
-      - "#91d7e3"
+      - "#89dceb"
       - bold
     inactiveBorderColor:
-      - "#a5adcb"
-    optionsTextColor:
-      - "#8aadf4"
-    selectedLineBgColor:
-      - "#363a4f"
-    cherryPickedCommitBgColor:
-      - "#494d64"
-    cherryPickedCommitFgColor:
-      - "#91d7e3"
-    unstagedChangesColor:
-      - "#ed8796"
-    defaultFgColor:
-      - "#cad3f5"
+      - "#a6adc8"
     searchingActiveBorderColor:
-      - "#eed49f"
+      - "#f9e2af"
+    optionsTextColor:
+      - "#89b4fa"
+    selectedLineBgColor:
+      - "#313244"
+    inactiveViewSelectedLineBgColor:
+      - "#6c7086"
+    cherryPickedCommitFgColor:
+      - "#89dceb"
+    cherryPickedCommitBgColor:
+      - "#45475a"
+    markedBaseCommitFgColor:
+      - "#89b4fa"
+    markedBaseCommitBgColor:
+      - "#f9e2af"
+    unstagedChangesColor:
+      - "#f38ba8"
+    defaultFgColor:
+      - "#cdd6f4"
     authorColors:
-      "*": "#b7bdf8"
+      "*": "#b4befe"
 customCommands:
   - key: c
     description: "czg を利用して絵文字無しコミットを行う"
