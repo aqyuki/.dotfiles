@@ -1,6 +1,6 @@
 tap "floci-io/floci"
 tap "k1low/tap", "https://github.com/k1LoW/homebrew-tap"
-tap "stablyai/orca"
+tap "stablyai/orca", trusted: true
 tap "steipete/tap", trusted: true
 # Securely store and access AWS credentials in development environments
 brew "aws-vault"
@@ -68,10 +68,20 @@ cask "1password-cli"
 cask "android-studio"
 # Menu bar usage monitor for Codex and Claude
 cask "steipete/tap/codexbar", trusted: true
+# Rounded Japanese sans serif derived from Source Han Sans
+cask "font-genjyuugothic-l"
+# Japanese coding typeface combining Hack and GenJyuu Gothic
+cask "font-hackgen"
 # Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# Five monospaced coding families with matching character widths
+cask "font-monaspace"
+# Monaspace coding typefaces patched with Nerd Fonts icons
+cask "font-monaspace-nf"
 # Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
+# Japanese JetBrains Mono variant with Nerd Fonts icons
+cask "font-udev-gothic-nf"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
