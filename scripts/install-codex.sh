@@ -8,5 +8,5 @@ fi
 
 # Install Codex
 # ref: https://learn.chatgpt.com/ja-JP/docs/codex/cli
-curl -fsSL https://chatgpt.com/codex/install.sh | NON_INTERACTIVE=true sh
+curl -fsSL https://chatgpt.com/codex/install.sh | CODEX_NON_INTERACTIVE=true sh
 codex completion fish > $XDG_CONFIG_HOME/fish/completions/codex.fish
