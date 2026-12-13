@@ -60,6 +60,8 @@ brew "xcodes"
 brew "ykman"
 # Official CLI for the Floci local AWS emulator
 brew "floci-io/floci/floci", trusted: true
+# A Git subcommand that makes `git worktree` simple
+brew "k1low/tap/git-wt", trusted: true
 # octocov is a toolkit for collecting code metrics (code coverage, code to test ratio and test execution time).
 brew "k1low/tap/octocov", trusted: true
 # Command-line interface for 1Password
