@@ -44,6 +44,7 @@ starship init fish | source
 
 # abbr
 abbr --add --global lg lazygit
+abbr --add --global wt cd-wt
 abbr --add --global ghqc ghq-clone
 abbr --add --global proot 'cd (git rev-parse --show-toplevel)'
 abbr --add --global --command git pf 'push --force-if-includes  --force-with-lease'
