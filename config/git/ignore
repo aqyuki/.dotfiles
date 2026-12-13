@@ -58,6 +58,9 @@ mise.local.toml
 *.pyc
 *.pyo
 
+# git-wt
+.wt
+
 # Claude Code
 **/.claude/settings.local.json
 **/.claude/.cc-writes/

@@ -22,6 +22,9 @@ set --global --export FZF_DEFAULT_OPTS "--height 50% --layout reverse --border r
 # ghq
 set --global --export GHQ_ROOT $HOME/projects
 
+# git-wt
+git wt --init fish | source
+
 # Go
 set --global --export GOPATH $HOME/go
 set --global --export GOBIN $GOPATH/bin
