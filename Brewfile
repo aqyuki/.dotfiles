@@ -1,7 +1,5 @@
 tap "floci-io/floci"
 tap "k1low/tap", "https://github.com/k1LoW/homebrew-tap"
-tap "stablyai/orca", trusted: true
-tap "steipete/tap", trusted: true
 # Securely store and access AWS credentials in development environments
 brew "aws-vault"
 # Official Amazon AWS command-line interface
@@ -28,6 +26,8 @@ brew "fzf"
 brew "gh"
 # Remote repository management made easy
 brew "ghq"
+# Distributed revision control system
+brew "git"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
 # GNU Privacy Guard (OpenPGP)
@@ -68,8 +68,6 @@ brew "k1low/tap/octocov", trusted: true
 cask "1password-cli"
 # Tools for building Android applications
 cask "android-studio"
-# Menu bar usage monitor for Codex and Claude
-cask "steipete/tap/codexbar", trusted: true
 # Rounded Japanese sans serif derived from Source Han Sans
 cask "font-genjyuugothic-l"
 # Japanese coding typeface combining Hack and GenJyuu Gothic
