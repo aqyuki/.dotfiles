@@ -10,6 +10,8 @@ fish_add_path $XDG_BIN_HOME
 set --global --export HOMEBREW_NO_ANALYTICS 1
 set --global --export HOMEBREW_NO_AUTO_UPDATE 1
 set --global --export HOMEBREW_NO_ENV_HINTS 1
+fish_add_path --prepend /opt/homebrew/bin
+fish_add_path --prepend /opt/homebrew/sbin
 
 # gpg
 set --global --export GPG_TTY (tty)
