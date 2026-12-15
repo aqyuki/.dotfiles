@@ -36,6 +36,10 @@
 	insteadOf = git@github.com:
 	insteadOf = ssh://git@github.com/
 
+[credential "https://gitlab.com"]
+	helper =
+	helper = !/opt/homebrew/bin/glab auth git-credential
+
 [include]
   path = ~/.config/git/config.local
 
