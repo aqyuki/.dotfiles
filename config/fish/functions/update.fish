@@ -14,7 +14,4 @@ function update --description 開発ツール類の更新を行う
     agy update
     claude update
     codex update
-
-    # Agent Skills
-    skills update --global
 end
