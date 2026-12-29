@@ -33,3 +33,5 @@ self_update = { auto = true }
 [settings.skills]
 dirs = [".agents/skills", ".claude/skills"]
 global_dirs = [".agents/skills", ".claude/skills"]
+auto_sync = true
+prune = true
