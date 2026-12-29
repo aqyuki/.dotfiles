@@ -6,5 +6,30 @@ pnpm = "12"
 oxfmt = "latest"
 "npm:@informalsystems/quint" = "latest"
 
+[skills.grill-me]
+source = "github:mattpocock/skills"
+path = "skills/productivity/grill-me"
+exclude = ["agents/**"]
+
+[skills.grilling]
+source = "github:mattpocock/skills"
+path = "skills/productivity/grilling"
+exclude = ["agents/**"]
+
+[skills.writing-for-agents]
+source = "github:mattpocock/skills"
+path = "skills/productivity/writing-for-agents"
+exclude = ["agents/**"]
+
+[skills.pstack]
+source = "github:cursor/plugins"
+path = "pstack/skills/*"
+dirs = [".claude/skills"]
+
 [settings]
+experimental = true
 self_update = { auto = true }
+
+[settings.skills]
+dirs = [".agents/skills", ".claude/skills"]
+global_dirs = [".agents/skills", ".claude/skills"]
