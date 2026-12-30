@@ -26,6 +26,10 @@ source = "github:cursor/plugins"
 path = "pstack/skills/*"
 dirs = [".claude/skills"]
 
+[skills.handoff]
+source = "github:mattpocock/skills"
+path = "skills/productivity/handoff"
+
 [settings]
 experimental = true
 self_update = { auto = true }
