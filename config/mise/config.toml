@@ -26,6 +26,11 @@ source = "github:cursor/plugins"
 path = "pstack/skills/*"
 dirs = [".claude/skills"]
 
+[skills.impeccable]
+source = "github:pbakaus/impeccable"
+path = ".claude/skills/impeccable"
+dirs = [".claude/skills"]
+
 [skills.handoff]
 source = "github:mattpocock/skills"
 path = "skills/productivity/handoff"
