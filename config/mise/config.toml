@@ -30,6 +30,10 @@ dirs = [".claude/skills"]
 source = "github:mattpocock/skills"
 path = "skills/productivity/handoff"
 
+[skills.deslop]
+source = "github:cursor/plugins"
+path = "cursor-team-kit/skills/deslop"
+
 [settings]
 experimental = true
 self_update = { auto = true }
