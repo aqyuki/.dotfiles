@@ -3,6 +3,9 @@
 	email = yksk171118@gmail.com
 	name = aqyuki
 
+[init]
+	defaultBranch = master
+
 [commit]
 	gpgsign = true
 
